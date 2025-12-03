@@ -17,8 +17,8 @@ The model generally makes reasonable predictions when prices follow a normal tre
 3. Large Differences: In some predictions, there are still significant differences between the real value and the estimated value. The error rate remains high, especially for outliers in the dataset.
 
 The model reached a stable state with the following metrics during training:
-- Training Loss (Huber): ~0.0007
-- Validation Loss (Huber): ~0.0005
+- Training Loss (Huber): ~0,0005
+- Validation Loss (Huber): ~0,0002
 - Mean Absolute Error (MAE): ~0.02
 
 ## Technologies Used
@@ -27,3 +27,4 @@ The model reached a stable state with the following metrics during training:
 - TensorFlow / Keras
 - Scikit-Learn
 - Matplotlib
+
